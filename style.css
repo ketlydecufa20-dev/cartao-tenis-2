@@ -1,0 +1,67 @@
+/* destaque, container, titulo, valor,categoria */
+
+body{
+    background-color:rgb(216, 210, 202) ;
+    color:rgb(230, 226, 226);
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+    height: 100vh; 
+}
+
+img{
+     width: 350px;
+    height: 350px;
+    border-radius: 9px;
+}
+  
+.img{
+    background-color: rgb(19, 18, 18);
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    
+}
+
+.container{
+background-color: #0d0d0e;
+height: 490px;
+width: 380px;
+padding-top: 10px;
+border-radius: 10px;
+margin: 20px;
+
+
+
+}
+
+.titulo {
+    font-size: 20px;
+    text-transform: uppercase;
+    font-family: tahoma;
+    color: rgb(241, 237, 237);
+    margin-left: 16px;
+    padding: 0px;
+}
+
+.valor {
+    font-size: 15px;
+    text-transform: uppercase;
+    font-family: tahoma;
+    color: rgb(241, 237, 237);
+    margin-left: 16px;
+
+}
+
+.botao {
+    background-color: #ebeff3;
+    font-size: 14px;
+    color: rgb(39, 43, 48);
+    font-family: arial;
+    text-align: center;
+    width: 320px;
+    border-radius: 30px;
+    padding: 12px;
+    
+    margin: 0 auto;
+}
